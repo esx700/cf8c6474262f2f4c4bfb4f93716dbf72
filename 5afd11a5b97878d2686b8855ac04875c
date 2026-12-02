@@ -2,8 +2,10 @@
   "appId": 374,
   "domains": [
     "dehewunz4k3zc.cloudfront.net",
-    "d1tqd8ppvb4ro.cloudfront.net"
+    "d1tqd8ppvb4ro.cloudfront.net",
+    "d368cuhccwysn0.cloudfront.net",
+    "dp2l1bztx8f43.cloudfront.net"
   ],
   "healthPath": "/api/v1/health",
-  "updatedAt": "2026-12-02T06:01:21Z"
+  "updatedAt": "2026-12-02T13:14:41Z"
 }
